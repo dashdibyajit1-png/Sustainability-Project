@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glowing outer radar pulse circle -->
+    <path
+        android:strokeColor="#3352F6A4"
+        android:strokeWidth="2.5"
+        android:pathData="M54,22 A32,32 0 1,0 54,86 A32,32 0 1,0 54,22" />
+    
+    <!-- Central eco leaf emblem with radiant green gradient -->
+    <path
+        android:pathData="M54,28 C64,28 76,36 78,50 C80,64 68,76 54,78 C54,64 48,52 38,44 C34,40 32,34 32,30 C40,30 48,28 54,28 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="32"
+                android:startY="28"
+                android:endX="78"
+                android:endY="78"
+                android:type="linear">
+                <item android:color="#70FFAF" android:offset="0.0" />
+                <item android:color="#20DF7F" android:offset="0.6" />
+                <item android:color="#00A859" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Leaf stem & news pulse line -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M38,72 C44,62 50,54 58,46 M48,56 L56,56 M42,64 L50,64" />
+</vector>

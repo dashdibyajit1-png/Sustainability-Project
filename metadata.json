@@ -1,0 +1,6 @@
+{
+  "name": "EcoPulse",
+  "description": "Scans breaking global sustainability news and publishes curated daily eco editions with AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
